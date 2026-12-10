@@ -17,5 +17,5 @@ on:
 jobs:
   call-workflow-passing-data:
     name: Documentation
-    uses: ROCm/rocm-docs-core/.github/workflows/linting.yml@ade2da717de3622eaca1daf602609779e4feea7e
+    uses: ROCm/rocm-docs-core/.github/workflows/linting.yml@1d4425c48c854b8f4ad8dd65faa9919880ea74c6
 
