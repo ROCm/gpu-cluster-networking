@@ -45,7 +45,13 @@ Cluster Documentation Hub
      <span class="id-card-desc">Optimize the network for AMD Instinct™ GPU applications.</span>
      <span class="id-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
    </a>
-   <a class="id-card" href="https://instinct.docs.amd.com/projects/MI3XX-reference/latest/index.html">
+      <a class="id-card" href="https://instinct.docs.amd.com/projects/cluster-software-installation/latest/">
+     <span class="id-card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+     <span class="id-card-title">Software Installation Guide</span>
+     <span class="id-card-desc">Install and configure the software stack for AMD Instinct&trade; AI and HPC clusters, including provisioning, Slurm, Lmod, and monitoring.</span>
+     <span class="id-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+   </a>
+      <a class="id-card" href="https://instinct.docs.amd.com/projects/MI3XX-reference/latest/index.html">
      <span class="id-card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M20 9h2M20 14h2M2 9h2M2 14h2"/></svg></span>
      <span class="id-card-title">MI3XX Reference Design</span>
      <span class="id-card-desc">Reference design materials and topology examples for the AMD Instinct™ MI3XX platform.</span>
