@@ -38,6 +38,7 @@ Integrations
 IPV
 JunOS
 LiteLLM
+Lmod
 Loopback
 MCA
 Misconfigured
@@ -74,6 +75,7 @@ SG
 SGLang
 SHM
 SLAs
+Slurm
 SmartFabric
 SMP
 SONiC
