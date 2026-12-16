@@ -17,7 +17,7 @@ build:
         if [ "$READTHEDOCS_VERSION_TYPE" != "external" ]; then
           exit 0
         fi
-        # Fetch develop's history (not just its tip) so the common ancestor with
+        # Fetch the full develop history (not just its tip) so the common ancestor with
         # this PR branch is reachable.
         git fetch origin develop || true
         BASE=$(git merge-base origin/develop HEAD || true)
