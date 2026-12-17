@@ -16,6 +16,7 @@ setting_all_article_info = False
 
 external_toc_path = "./sphinx/_toc.yml"
 
+external_projects_remote_repository = ""
 external_projects_current_project = "gpu-cluster-networking"
 
 html_theme = "rocm_docs_theme"
